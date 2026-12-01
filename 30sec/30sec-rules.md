@@ -27,9 +27,10 @@ This document explains the standard process for generating 30-second short-form 
 ---
 
 ## 3. Audio & Voiceover
-- **TTS Generator:** Sarvam AI or macOS system TTS (`say`).
+- **Voiceover Only:** Do NOT add background music (BGM is reserved for celebrity videos).
+- **TTS Generator:** Sarvam AI (`bulbul:v3`) or macOS system TTS (`say`).
 - **Pacing:** Fast-paced, engaging hook in the first 3 seconds.
-- **CTA:** End with a strong Call-To-Action (e.g. *"Comment 'MANGAL' to find out your placement!"*).
+- **CTA:** End with a strong Call-To-Action (e.g. *"Comment 'SHANI' to find out!"*).
 
 ---
 

@@ -33,3 +33,43 @@ reels-factory/public/generated/
 
 # Remotion / bundler temp
 .remotion/
+
+# Added during workspace transfer
+.venv/
+venv/
+*.pyc
+.dart_tool/
+.wrangler/
+build/
+.next/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.aac
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.bin
+*.onnx
+*.gguf
+*.apk
+*.aab
+*.ipa
+*.zip
+*.tar.gz
+*.7z
+*.sqlite
+*.sqlite3
+*.heapsnapshot
+client_secret*.json
+*service_account*.json
+*.session
+*_cred.txt
+*.swp

@@ -7,7 +7,7 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.499",
-    "@remotion/google-fonts": "^4.0.499",
+    "@remotion/google-fonts": "4.0.499",
     "@remotion/tailwind-v4": "4.0.499",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -27,7 +27,10 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
-    "render:mangal": "remotion render DynamicKundli out/mangal_dosh.mp4"
+    "render:mangal": "remotion render DynamicKundli out/mangal_dosh.mp4",
+    "render:sadesati": "remotion render SadeSatiKundli out/sade_sati.mp4",
+    "render:gajakesari": "remotion render GajakesariKundli out/gajakesari.mp4",
+    "render:kaalsarp": "remotion render KaalSarpKundli out/kaalsarp.mp4"
   },
   "sideEffects": [
     "*.css"
